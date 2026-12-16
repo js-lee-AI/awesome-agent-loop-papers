@@ -1,12 +1,12 @@
 <h1 align="center">🔁 Awesome Agent Loop Papers</h1>
 
 <p align="center">
-<b>569 papers and 100 open-source artifacts on the agent loop</b>: the reading list for<br>
+<b>572 papers and 100 open-source artifacts on the agent loop</b>: the reading list for<br>
 how LLM agents are controlled, trained, skilled, harnessed, evaluated, and broken.
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/papers-569-0F4C5C?style=flat-square&labelColor=2b2b2b" alt="papers indexed">
+<img src="https://img.shields.io/badge/papers-572-0F4C5C?style=flat-square&labelColor=2b2b2b" alt="papers indexed">
 <img src="https://img.shields.io/badge/artifacts-100-0F4C5C?style=flat-square&labelColor=2b2b2b" alt="open-source artifacts catalogued">
 <a href="https://ssrn.com/abstract=7186738"><img src="https://img.shields.io/badge/DOI-10.2139%2Fssrn.7186738-0F4C5C?style=flat-square&labelColor=2b2b2b" alt="DOI: 10.2139/ssrn.7186738"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC--BY--4.0-0F4C5C?style=flat-square&labelColor=2b2b2b" alt="License: CC BY 4.0"></a>
@@ -32,15 +32,15 @@ Curated, section-organized reading list and artifact catalog for the survey
 
 > The survey treats the **agent loop**, not the model in isolation, as the unit of analysis: the loop *paradigms* that shape reasoning/action/search, the *trained* loops that absorb control into weights, the *mechanics* (termination, verification, context, recovery) that govern any loop, the *skills* that externalize competence into portable procedure, the *harnesses* that instantiate it, and the *evaluation* and *safety* problems it creates. This repo mirrors that structure.
 
-Currently indexing **569 papers** (385 cited in the survey text plus 184 additional curated 2026 papers, each verified against its arXiv or DOI record) across the survey's sections, plus **100 real-world open-source artifacts** (frameworks, coding harnesses, memory, context, sandbox, ingestion, tool-server and observability infrastructure, skill libraries and registries, and training and evaluation tools). The survey itself is a fixed record; this list keeps moving after it, and is maintained independently.
+Currently indexing **572 papers** (385 cited in the survey text plus 187 additional curated 2026 papers, each verified against its arXiv or DOI record) across the survey's sections, plus **100 real-world open-source artifacts** (frameworks, coding harnesses, memory, context, sandbox, ingestion, tool-server and observability infrastructure, skill libraries and registries, and training and evaluation tools). The survey itself is a fixed record; this list keeps moving after it, and is maintained independently.
 
 <a id="contents"></a>
 ## Contents
 
 - [Introduction](#introduction) (30)
-- [Background and Definitions](#background-and-definitions) (19)
+- [Background and Definitions](#background-and-definitions) (20)
 - [Loop Paradigms](#loop-paradigms) (36)
-- [Loop Mechanics](#loop-mechanics) (83)
+- [Loop Mechanics](#loop-mechanics) (85)
 - [Trained Loops](#trained-loops) (69)
 - [Skills](#skills) (77)
 - [Harnesses and Orchestration](#harnesses-and-orchestration) (95)
@@ -228,7 +228,7 @@ Libraries that train the model inside an agent loop, and the harnesses and bench
 ## Background and Definitions
 
 <details>
-<summary><b>Show 19 papers</b></summary>
+<summary><b>Show 20 papers</b></summary>
 
 - [Cognitive Architectures for Language Agents](https://arxiv.org/abs/2309.02427) — Sumers et al. 2023
 - [The Agent Use of Agent Beings: Agent Cybernetics Is the Missing Science of Foundation Agents](https://arxiv.org/abs/2605.10754) — Wang et al. 2026
@@ -247,12 +247,12 @@ Libraries that train the model inside an agent loop, and the harnesses and bench
 - [Agentic Large Language Models, a Survey](https://arxiv.org/abs/2503.23037) — Plaat et al. 2025
 - [A Comprehensive Survey on Agent Skills: Taxonomy, Techniques, and Applications](https://arxiv.org/abs/2605.07358) — Zhou et al. 2026
 
-*Additional 2026 reading (3), curated alongside the survey (not yet cited in the paper text):*
+*Additional 2026 reading (4), curated alongside the survey (not yet cited in the paper text):*
 
 - [The Hitchhiker's Guide to Agentic AI: From Foundations to Systems](https://arxiv.org/abs/2606.24937) — Roitman 2026 · Practitioner book covering full agentic AI stack from foundations to production systems.
 - [Multi-Agent Debate Strategies: Survey, Taxonomy, and Challenges](https://arxiv.org/abs/2607.26212) — Motger et al. 2026 · Maps 141 multi-agent debate studies onto participant, interaction and agreement axes, finding convergence on one narrow pattern by convention, not comparison.
 - [Beyond the Leaderboard: A Synthesis of Tool-Use, Planning, and Reasoning Failures in Large Language Model Agents](https://arxiv.org/abs/2607.05775) — Albayaydh et al. 2026 · Synthesizes 27 benchmark and audit papers into six failure clusters, showing strong sub-task scores do not translate into end-to-end success.
-- [What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification](https://doi.org/10.21203/rs.3.rs-10060294/v1) — Ren et al. 2026 · Codes 56 autonomous research systems on seven axes, from loop topology to verifier gate scope; only 4 systems gate paper-level claims, and none gates a full manuscript before release.
+- [What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification](https://doi.org/10.21203/rs.3.rs-10060294/v1) — Ren et al. 2026 · Codes 56 autonomous-research systems on seven axes, among them loop topology and verifier-gate scope, and finds that four can block selected paper-level claims before release and none can block a full manuscript; the coding was done from public documents through June 2026 without double-coding.
 
 </details>
 
@@ -310,7 +310,7 @@ Libraries that train the model inside an agent loop, and the harnesses and bench
 ## Loop Mechanics
 
 <details>
-<summary><b>Show 83 papers</b></summary>
+<summary><b>Show 85 papers</b></summary>
 
 - [s1: Simple Test-Time Scaling](https://arxiv.org/abs/2501.19393) — Muennighoff et al. 2025
 - [Efficiently Scaling LLM Reasoning with Certaindex](https://arxiv.org/abs/2412.20993) — Fu et al. 2024
@@ -365,7 +365,7 @@ Libraries that train the model inside an agent loop, and the harnesses and bench
 - [FineVerify: Scaling Test-Time Compute with Fine-Grained Self-Verification for Agentic Search](https://arxiv.org/abs/2606.00660) — Zhao et al. 2026
 - [Budgeted Act-or-Defer Multi-Agent LLM Deliberation with Local Reliability Bounds](https://arxiv.org/abs/2606.29654) — Wang et al. 2026
 
-*Additional 2026 reading (31), curated alongside the survey (not yet cited in the paper text):*
+*Additional 2026 reading (33), curated alongside the survey (not yet cited in the paper text):*
 
 - [Self-Healing Agentic Orchestrators for Reliable Tool-Augmented Large Language Model Systems](https://arxiv.org/abs/2606.01416) — Babu et al. 2026 · Orchestration-level failure recovery for tool-augmented agents beyond model-level errors.
 - [Exploring Cross-Scenario Generality of Agentic Memory Systems: Diagnostics and a Strong Baseline](https://arxiv.org/abs/2606.04315) — Chen et al. 2026 · Diagnoses poor cross-scenario generalization of memory systems and proposes a strong baseline.
@@ -398,8 +398,8 @@ Libraries that train the model inside an agent loop, and the harnesses and bench
 - [TRAJDEBUG: Tracing Error Lifecycle to Identify Critical Failures in Long-Horizon Agent Trajectories](https://arxiv.org/abs/2608.06346) — Qi et al. 2026 · Locates the earliest step actually responsible for a failure rather than any local error, using multi-granularity history compression to keep evidence scattered across a long trajectory reachable.
 - [AgonAlpha: Autonomous Alpha Discovery via Prompt Economy and Scalable Agentic Search](https://arxiv.org/abs/2608.11250) — Ye et al. 2026 · Runs alpha mining as a propose-and-review loop: the proposer freezes each candidate as a report with its hypothesis, expression and platform evidence, a reviewer in a fresh context can rerun the evaluation and zero the score, and a scheduler that counts jobs still running splits the budget across lineages. On five authors' accounts with six model backends, 17 of 60 submissions got WorldQuant BRAIN's top grade and the reviewer zeroed 2 of the 24 reports it audited. Every figure is BRAIN's score on the same 2019 to 2023 window the formulas were selected on, with no out-of-sample result, baseline or ablation, and the repository holds the prompts and the scheduler but not the run records.
 - [AutoSR: Automatic Symbolic Regression by Searching Research States](https://arxiv.org/abs/2608.16876) — Zhang et al. 2026 · Searches over research states rather than bare equations: each node keeps a candidate equation with its motivation, numerical probes, failed attempts and an independent review, and proposer and reviewer agents grow the tree under Monte Carlo tree search with progressive widening, next to a loop that runs PySR, SISSO and FEX. On nine problems picked for difficulty it recovers an equation equivalent to the ground truth each time, including three cp3-bench problems that none of 12 published systems solved. Each case is one successful run with no repeats or ablations, the reported time counts only the session that found the answer, the paper does not name the model behind the agents, and the repository has the prompts and the scheduler but not the nine runs.
-- [AutoNumerics: An Autonomous, PDE-Agnostic Multi-Agent Pipeline for Scientific Computing](https://arxiv.org/abs/2602.17607) — Du et al. 2026 · Builds classical numerical PDE solvers from a natural-language problem with planner, coder and critic agents; each solver checks its own residual and restarts from a fresh context on failure, and it reaches the lowest error on all 5 CodePDE problems.
-- [OptimAI: Optimization from Natural Language Using LLM-Powered AI Agents](https://arxiv.org/abs/2504.16918) — Thind et al. 2025 · Turns a natural-language optimization problem into solver code with formulator, planner, coder and code-critic agents; a UCB scheduler switches between candidate plans, and the system solves 88.1% of NLP4LP and 82.3% of Optibench.
+- [AutoNumerics: An Autonomous, PDE-Agnostic Multi-Agent Pipeline for Scientific Computing](https://arxiv.org/abs/2602.17607) — Du et al. 2026 · Builds classical PDE solvers from a natural-language problem: a planner proposes ten schemes and a selector keeps five, each solver is debugged on a coarse grid before it runs at full resolution, one that runs out of repairs is discarded and rewritten from scratch, and problems without a known solution are judged by their PDE residual. With GPT-4.1 the arXiv version has the lowest error on all five CodePDE problems, and on 11 of the 19 problems with analytic solutions among the 24 it reports from its own 200-PDE suite the relative error is 10⁻⁶ or lower, while the biharmonic and 5D Helmholtz cases fail. The baseline numbers are copied from the CodePDE paper, and the released results come from a later rerun that scores four of the CodePDE problems with a different residual, leaves out Darcy, and says those values must not be compared with CodePDE's published errors.
+- [OptimAI: Optimization from Natural Language Using LLM-Powered AI Agents](https://arxiv.org/abs/2504.16918) — Thind et al. 2025 · Turns a natural-language optimization problem into solver code with formulator, planner, coder, code-critic, decider and verifier roles; the planner writes several candidate plans, and while no code passes, a UCB rule over the decider's scores picks which plan to debug next. It solves 88.1% of NLP4LP with o1-mini as planner and 82.3% of Optibench with DeepSeek-R1; on Optibench problems that need more than three debugging rounds the UCB schedule cuts token use from 64,552 to 18,072 per problem at the same 69% accuracy, and dropping the planner or the critic multiplies the debugging rounds by 4.6 and 3.6. The two baselines were rerun on GPT-4o only, where OptimAI with GPT-4o throughout gets 79.1% on NLP4LP against OptiMUS's 71.6%, each number comes from a single pass with no repeated runs reported, and the traveling-salesman, job-shop and set-cover cases are worked examples rather than measured comparisons.
 
 </details>
 
@@ -897,9 +897,9 @@ Thanks to everyone who has suggested, verified, or annotated a paper here:
 
 | | Contributor | Contributed |
 |---|---|---|
+| <a href="https://github.com/WhymustIhaveaname"><img src="https://github.com/WhymustIhaveaname.png?size=48" width="48" height="48" alt="@WhymustIhaveaname"></a> | **[@WhymustIhaveaname](https://github.com/WhymustIhaveaname)** | AutoNumerics and OptimAI, two planner-coder-critic loops for PDE solvers and optimization models, under Loop Mechanics, and a survey of 56 autonomous-research systems (What's Missing in Autonomous Research?) under Background and Definitions, all three submitted by one of their authors ([#10](https://github.com/js-lee-AI/awesome-agent-loop-papers/pull/10)); AgonAlpha, alpha mining whose reviewer reruns each candidate and can veto it, and AutoSR, symbolic regression run as a search over research states, under Loop Mechanics, both submitted by one of their co-first authors ([#7](https://github.com/js-lee-AI/awesome-agent-loop-papers/pull/7)); Agon, a research orchestrator built from producer and critic loops, under Harnesses and Orchestration, and SciΠvot, a benchmark of research decisions built from senior researchers' corrections, under Evaluation, both submitted by their first author ([#5](https://github.com/js-lee-AI/awesome-agent-loop-papers/pull/5)) |
 | <a href="https://github.com/ChaoYue0307"><img src="https://github.com/ChaoYue0307.png?size=48" width="48" height="48" alt="@ChaoYue0307"></a> | **[@ChaoYue0307](https://github.com/ChaoYue0307)** | Harness Engineering for Language Agents, which splits the harness layer into control, agency and runtime, submitted by its first author, under Harnesses and Orchestration ([#9](https://github.com/js-lee-AI/awesome-agent-loop-papers/pull/9)) |
 | <a href="https://github.com/sunyuhan19981208"><img src="https://github.com/sunyuhan19981208.png?size=48" width="48" height="48" alt="@sunyuhan19981208"></a> | **[@sunyuhan19981208](https://github.com/sunyuhan19981208)** | MultiAgent-OPD, which trains the Searchers of a Leader-Searcher-Answerer team from a frozen teacher and the other two roles from the final answer, submitted by its first author, under Trained Loops ([#8](https://github.com/js-lee-AI/awesome-agent-loop-papers/pull/8)); the TaoLive report on training a compact model to keep working as its harness changes, under Harnesses and Orchestration. Submitted by one of its authors to the sibling list ([#15](https://github.com/js-lee-AI/awesome-llm-agent-papers/pull/15)) and carried over here, where it fits better |
-| <a href="https://github.com/WhymustIhaveaname"><img src="https://github.com/WhymustIhaveaname.png?size=48" width="48" height="48" alt="@WhymustIhaveaname"></a> | **[@WhymustIhaveaname](https://github.com/WhymustIhaveaname)** | AgonAlpha, alpha mining whose reviewer reruns each candidate and can veto it, and AutoSR, symbolic regression run as a search over research states, under Loop Mechanics, both submitted by one of their co-first authors ([#7](https://github.com/js-lee-AI/awesome-agent-loop-papers/pull/7)); Agon, a research orchestrator built from producer and critic loops, under Harnesses and Orchestration, and SciΠvot, a benchmark of research decisions built from senior researchers' corrections, under Evaluation, both submitted by their first author ([#5](https://github.com/js-lee-AI/awesome-agent-loop-papers/pull/5)) |
 | <a href="https://github.com/passionate11"><img src="https://github.com/passionate11.png?size=48" width="48" height="48" alt="@passionate11"></a> | **[@passionate11](https://github.com/passionate11)** | ToolMaster, which trains a model to try tools out before relying on them, submitted by one of its two first authors, under Trained Loops ([#6](https://github.com/js-lee-AI/awesome-agent-loop-papers/pull/6)) |
 | <a href="https://github.com/dukesun99"><img src="https://github.com/dukesun99.png?size=48" width="48" height="48" alt="@dukesun99"></a> | **[@dukesun99](https://github.com/dukesun99)** | Corpus2Skill, which induces agent skills from a document corpus rather than from trajectories, submitted by one of its authors, under Skills ([#4](https://github.com/js-lee-AI/awesome-agent-loop-papers/pull/4)) |
 | <a href="https://github.com/razzant"><img src="https://github.com/razzant.png?size=48" width="48" height="48" alt="@razzant"></a> | **[@razzant](https://github.com/razzant)** | Ouroboros, a self-developing coding-agent harness, submitted by its maintainer, under Harnesses and Orchestration ([#3](https://github.com/js-lee-AI/awesome-agent-loop-papers/pull/3)) |
@@ -937,6 +937,7 @@ The field-wide companion, *LLM Agents: A Survey*, is a separate record: DOI [`10
 <a id="updates"></a>
 ## Updates
 
+- **2026-12-16**: AutoNumerics and OptimAI added under Loop Mechanics, and a survey of 56 autonomous-research systems (What's Missing in Autonomous Research?) under Background and Definitions, by [@WhymustIhaveaname](https://github.com/WhymustIhaveaname), one of their authors. The pull request edited this README, which is generated, so all three moved into the generator with annotations. AutoNumerics rewrites a PDE solver from scratch when its repairs run out, OptimAI uses a UCB rule to choose which plan to debug next, and the survey finds that none of the 56 systems can block a full manuscript before release. 569 to 572.
 - **2026-11-28**: Harness Engineering for Language Agents added under Harnesses and Orchestration by [@ChaoYue0307](https://github.com/ChaoYue0307), its first author. The pull request edited this README, which is generated, so it moved into the generator with an annotation. Its audit of 63 works finds papers and benchmarks mostly describing observability, interfaces and feedback, and engineering notes mostly describing runtime, control and governance. 568 to 569.
 - **2026-11-28**: MultiAgent-OPD added under Trained Loops by [@sunyuhan19981208](https://github.com/sunyuhan19981208), its first author. The pull request edited this README, which is generated, so it moved into the generator with an annotation. Searchers that learn from a frozen teacher bring the team to 38.68% exact match on seven QA sets, while Searchers trained on the final-answer reward stop searching and fall to 17.78%. 567 to 568.
 - **2026-11-28**: AgonAlpha and AutoSR added under Loop Mechanics by [@WhymustIhaveaname](https://github.com/WhymustIhaveaname), a co-first author of both. The pull request edited this README, which is generated, so both moved into the generator with annotations. In AgonAlpha a reviewer in a fresh context reruns each candidate and zeroed 2 of the 24 reports it audited; AutoSR keeps every probe and failed attempt in its search states and recovers three cp3-bench problems that none of 12 published systems solved. 565 to 567.
