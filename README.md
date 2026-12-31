@@ -1,12 +1,12 @@
 <h1 align="center">🔁 Awesome Agent Loop Papers</h1>
 
 <p align="center">
-<b>573 papers and 100 open-source artifacts on the agent loop</b>: the reading list for<br>
+<b>629 papers and 100 open-source artifacts on the agent loop</b>: the reading list for<br>
 how LLM agents are controlled, trained, skilled, harnessed, evaluated, and broken.
 </p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/papers-573-0F4C5C?style=flat-square&labelColor=2b2b2b" alt="papers indexed">
+<img src="https://img.shields.io/badge/papers-629-0F4C5C?style=flat-square&labelColor=2b2b2b" alt="papers indexed">
 <img src="https://img.shields.io/badge/artifacts-100-0F4C5C?style=flat-square&labelColor=2b2b2b" alt="open-source artifacts catalogued">
 <a href="https://ssrn.com/abstract=7186738"><img src="https://img.shields.io/badge/DOI-10.2139%2Fssrn.7186738-0F4C5C?style=flat-square&labelColor=2b2b2b" alt="DOI: 10.2139/ssrn.7186738"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC--BY--4.0-0F4C5C?style=flat-square&labelColor=2b2b2b" alt="License: CC BY 4.0"></a>
@@ -32,7 +32,7 @@ Curated, section-organized reading list and artifact catalog for the survey
 
 > The survey treats the **agent loop**, not the model in isolation, as the unit of analysis: the loop *paradigms* that shape reasoning/action/search, the *trained* loops that absorb control into weights, the *mechanics* (termination, verification, context, recovery) that govern any loop, the *skills* that externalize competence into portable procedure, the *harnesses* that instantiate it, and the *evaluation* and *safety* problems it creates. This repo mirrors that structure.
 
-Currently indexing **573 papers** (385 cited in the survey text plus 188 additional curated 2026 papers, each verified against its arXiv or DOI record) across the survey's sections, plus **100 real-world open-source artifacts** (frameworks, coding harnesses, memory, context, sandbox, ingestion, tool-server and observability infrastructure, skill libraries and registries, and training and evaluation tools). The survey itself is a fixed record; this list keeps moving after it, and is maintained independently.
+Currently indexing **629 papers** (385 cited in the survey text plus 244 additional curated papers) across the survey's sections, plus **100 real-world open-source artifacts** (frameworks, coding harnesses, memory, context, sandbox, ingestion, tool-server and observability infrastructure, skill libraries and registries, and training and evaluation tools). The survey itself is a fixed record; this list keeps moving after it, and is maintained independently.
 
 <a id="contents"></a>
 ## Contents
@@ -40,12 +40,12 @@ Currently indexing **573 papers** (385 cited in the survey text plus 188 additio
 - [Introduction](#introduction) (30)
 - [Background and Definitions](#background-and-definitions) (20)
 - [Loop Paradigms](#loop-paradigms) (36)
-- [Loop Mechanics](#loop-mechanics) (85)
-- [Trained Loops](#trained-loops) (69)
-- [Skills](#skills) (77)
-- [Harnesses and Orchestration](#harnesses-and-orchestration) (95)
-- [Evaluation](#evaluation) (66)
-- [Safety of the Loop](#safety-of-the-loop) (89)
+- [Loop Mechanics](#loop-mechanics) (96)
+- [Trained Loops](#trained-loops) (100)
+- [Skills](#skills) (82)
+- [Harnesses and Orchestration](#harnesses-and-orchestration) (101)
+- [Evaluation](#evaluation) (68)
+- [Safety of the Loop](#safety-of-the-loop) (90)
 - [Open Challenges and Future Directions](#open-challenges-and-future-directions) (6)
 - [Real-world artifacts](#real-world-artifacts)
 - [Contributing](#contributing)
@@ -247,7 +247,7 @@ Libraries that train the model inside an agent loop, and the harnesses and bench
 - [Agentic Large Language Models, a Survey](https://arxiv.org/abs/2503.23037) — Plaat et al. 2025
 - [A Comprehensive Survey on Agent Skills: Taxonomy, Techniques, and Applications](https://arxiv.org/abs/2605.07358) — Zhou et al. 2026
 
-*Additional 2026 reading (4), curated alongside the survey (not yet cited in the paper text):*
+*Additional reading (4), curated alongside the survey (not yet cited in the paper text):*
 
 - [The Hitchhiker's Guide to Agentic AI: From Foundations to Systems](https://arxiv.org/abs/2606.24937) — Roitman 2026 · Practitioner book covering full agentic AI stack from foundations to production systems.
 - [Multi-Agent Debate Strategies: Survey, Taxonomy, and Challenges](https://arxiv.org/abs/2607.26212) — Motger et al. 2026 · Maps 141 multi-agent debate studies onto participant, interaction and agreement axes, finding convergence on one narrow pattern by convention, not comparison.
@@ -296,7 +296,7 @@ Libraries that train the model inside an agent loop, and the harnesses and bench
 - [Behavioral Controllability of Agentic Models for Information Extraction: From Fixed Workflows to Reflective Agents](https://arxiv.org/abs/2607.15715) — Zhang et al. 2026
 - [Multi-Paradigm Agent Interaction in Practice: A Systematic Analysis of Generator-Evaluator, ReAct Loop, and Adversarial Evaluation in the buddyMe Framework](https://arxiv.org/abs/2605.16821) — Wang et al. 2026
 
-*Additional 2026 reading (4), curated alongside the survey (not yet cited in the paper text):*
+*Additional reading (4), curated alongside the survey (not yet cited in the paper text):*
 
 - [Bridge Evidence: Static Retrieval Utility Does Not Predict Causal Utility in Multi-Step Agentic Search](https://arxiv.org/abs/2607.15253) — Mukhopadhyay et al. 2026 · Static retrieval-utility metrics fail to predict causal usefulness in multi-step agentic search loops.
 - [Structured Feedback Improves Repair in an LLM Agent Loop](https://arxiv.org/abs/2607.14167) — Ray et al. 2026 · Isolates the retry loop's gain in admissible-alternative feedback, not JSON formatting, across 50 paired TextWorld games.
@@ -310,7 +310,7 @@ Libraries that train the model inside an agent loop, and the harnesses and bench
 ## Loop Mechanics
 
 <details>
-<summary><b>Show 85 papers</b></summary>
+<summary><b>Show 96 papers</b></summary>
 
 - [s1: Simple Test-Time Scaling](https://arxiv.org/abs/2501.19393) — Muennighoff et al. 2025
 - [Efficiently Scaling LLM Reasoning with Certaindex](https://arxiv.org/abs/2412.20993) — Fu et al. 2024
@@ -365,7 +365,7 @@ Libraries that train the model inside an agent loop, and the harnesses and bench
 - [FineVerify: Scaling Test-Time Compute with Fine-Grained Self-Verification for Agentic Search](https://arxiv.org/abs/2606.00660) — Zhao et al. 2026
 - [Budgeted Act-or-Defer Multi-Agent LLM Deliberation with Local Reliability Bounds](https://arxiv.org/abs/2606.29654) — Wang et al. 2026
 
-*Additional 2026 reading (33), curated alongside the survey (not yet cited in the paper text):*
+*Additional reading (44), curated alongside the survey (not yet cited in the paper text):*
 
 - [Self-Healing Agentic Orchestrators for Reliable Tool-Augmented Large Language Model Systems](https://arxiv.org/abs/2606.01416) — Babu et al. 2026 · Orchestration-level failure recovery for tool-augmented agents beyond model-level errors.
 - [Exploring Cross-Scenario Generality of Agentic Memory Systems: Diagnostics and a Strong Baseline](https://arxiv.org/abs/2606.04315) — Chen et al. 2026 · Diagnoses poor cross-scenario generalization of memory systems and proposes a strong baseline.
@@ -400,6 +400,17 @@ Libraries that train the model inside an agent loop, and the harnesses and bench
 - [AutoSR: Automatic Symbolic Regression by Searching Research States](https://arxiv.org/abs/2608.16876) — Zhang et al. 2026 · Searches over research states rather than bare equations: each node keeps a candidate equation with its motivation, numerical probes, failed attempts and an independent review, and proposer and reviewer agents grow the tree under Monte Carlo tree search with progressive widening, next to a loop that runs PySR, SISSO and FEX. On nine problems picked for difficulty it recovers an equation equivalent to the ground truth each time, including three cp3-bench problems that none of 12 published systems solved. Each case is one successful run with no repeats or ablations, the reported time counts only the session that found the answer, the paper does not name the model behind the agents, and the repository has the prompts and the scheduler but not the nine runs.
 - [AutoNumerics: An Autonomous, PDE-Agnostic Multi-Agent Pipeline for Scientific Computing](https://arxiv.org/abs/2602.17607) — Du et al. 2026 · Builds classical PDE solvers from a natural-language problem: a planner proposes ten schemes and a selector keeps five, each solver is debugged on a coarse grid before it runs at full resolution, one that runs out of repairs is discarded and rewritten from scratch, and problems without a known solution are judged by their PDE residual. With GPT-4.1 the arXiv version has the lowest error on all five CodePDE problems, and on 11 of the 19 problems with analytic solutions among the 24 it reports from its own 200-PDE suite the relative error is 10⁻⁶ or lower, while the biharmonic and 5D Helmholtz cases fail. The baseline numbers are copied from the CodePDE paper, and the released results come from a later rerun that scores four of the CodePDE problems with a different residual, leaves out Darcy, and says those values must not be compared with CodePDE's published errors.
 - [OptimAI: Optimization from Natural Language Using LLM-Powered AI Agents](https://arxiv.org/abs/2504.16918) — Thind et al. 2025 · Turns a natural-language optimization problem into solver code with formulator, planner, coder, code-critic, decider and verifier roles; the planner writes several candidate plans, and while no code passes, a UCB rule over the decider's scores picks which plan to debug next. It solves 88.1% of NLP4LP with o1-mini as planner and 82.3% of Optibench with DeepSeek-R1; on Optibench problems that need more than three debugging rounds the UCB schedule cuts token use from 64,552 to 18,072 per problem at the same 69% accuracy, and dropping the planner or the critic multiplies the debugging rounds by 4.6 and 3.6. The two baselines were rerun on GPT-4o only, where OptimAI with GPT-4o throughout gets 79.1% on NLP4LP against OptiMUS's 71.6%, each number comes from a single pass with no repeated runs reported, and the traveling-salesman, job-shop and set-cover cases are worked examples rather than measured comparisons.
+- [ExACT: Teaching AI Agents to Explore with Reflective-MCTS and Exploratory Learning](https://arxiv.org/abs/2410.02052) — Yu et al. 2024 · Adds reflection and multi-agent debate to Monte Carlo tree search for web agents. GPT-4o reaches 33.7% on VisualWebArena against 21.9% without search, at about nine times the tokens; fine-tuning on search traces recovers part of the gain.
+- [SWE-Search: Enhancing Software Agents with Monte Carlo Tree Search and Iterative Refinement](https://arxiv.org/abs/2410.20285) — Antoniades et al. 2024 · Adds Monte Carlo tree search, an LLM value agent and a final debate to a software agent. On SWE-bench Lite it gains 4.0 to 6.7 points over the same agent without search across five models, with GPT-4o rising from 25.7% to 31.0%.
+- [AgentFold: Long-Horizon Web Agents with Proactive Context Management](https://arxiv.org/abs/2510.24699) — Ye et al. 2025 · Trains a 30B web agent by supervised fine-tuning to fold past steps into summaries. It scores 36.2% on BrowseComp versus 30.0% for DeepSeek-V3.1-671B-A37B, but trails it on BrowseComp-ZH, 47.3% versus 49.2%.
+- [Look Back to Reason Forward: Revisitable Memory for Long-Context LLM Agents](https://arxiv.org/abs/2509.23040) — Shi et al. 2025 · Lets an agent reading a long document in chunks query its earlier memory states, trained with step-level rewards. At 6,400 documents the 7B model scores 80.8% on HotpotQA versus 75.8% for MemAgent, with slower training steps.
+- [Real-Time Reasoning Agents in Evolving Environments](https://arxiv.org/abs/2511.04898) — Wen et al. 2025 · Tests agents in three games whose state changes while the model is still thinking. As tasks get harder, a reactive agent falls from 0.89 to 0.15, while running a planner and a reactive model in parallel falls from 0.88 to 0.50.
+- [Sculptor: Empowering LLMs with Cognitive Agency via Active Context Management](https://arxiv.org/abs/2508.04664) — Li et al. 2025 · Gives models tools to split, fold, restore and search their own context. With task-specific prompts, Claude-4-Sonnet rises from 67% to 94% on NeedleBench-M-RS, while DeepSeek-V3 shows no average gain on PI-LLM.
+- [Speculative Actions: A Lossless Framework for Faster Agentic Systems](https://arxiv.org/abs/2510.04371) — Ye et al. 2025 · Runs a fast model alongside the slow agent to guess its next action, and keeps the guess only if it matches. In chess, three guesses per step reach 54.7% accuracy but save only 19.5% of the time; the single-step bound is 50%.
+- [The Pensieve Paradigm: Stateful Language Models Mastering Their Own Context](https://arxiv.org/abs/2602.12108) — Liu et al. 2026 · Trains Qwen3 models to take notes and delete text from their own context; StateLM-14B-RL scores 52.7% on a 150-question BrowseComp-Plus subset, against 5.5% for Qwen3-14B, though its keyword search often misses paraphrased evidence.
+- [Analyzing and Mitigating Cost-Inefficient Behaviors in Coding Agents](https://arxiv.org/abs/2609.30725) — Hu et al. 2026 · Analyzes 1,200 Claude Code and Mini-SWE-Agent trajectories for repeated reads, scripts and tests, which take up to 22.77% of task cost. Developer-written skills robustly cut cost in five of eight settings, CodeGraph retrieval in none.
+- [DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints](https://arxiv.org/abs/2612.47551) — Lee et al. 2026 · Reserves execution funds before drafting more plans and repairs only after large shortfalls, failed actions or unaffordable routes. Spends 15-22% less than tuned baselines on five benchmarks; gains of 0 to 3.0 points lack paired intervals.
+- [Quality-Blind Detection of Settling in Agentic AI Loops](https://arxiv.org/abs/2612.33758) — Wang and Woisetschläger 2026 · Stops agent loops using only artifact edits and accept or reject decisions. Over 12 task families it averages 52.4% quality in 25.3 rounds, against 50.0% in 73.3 when run to budget, but can stop early if small edits keep helping.
 
 </details>
 
@@ -408,7 +419,7 @@ Libraries that train the model inside an agent loop, and the harnesses and bench
 ## Trained Loops
 
 <details>
-<summary><b>Show 69 papers</b></summary>
+<summary><b>Show 100 papers</b></summary>
 
 - [ToRL: Scaling Tool-Integrated RL](https://arxiv.org/abs/2503.23383) — Li et al. 2025
 - [DeepResearcher: Scaling Deep Research via Reinforcement Learning in Real-World Environments](https://arxiv.org/abs/2504.03160) — Zheng et al. 2025
@@ -458,7 +469,7 @@ Libraries that train the model inside an agent loop, and the harnesses and bench
 - [ToolAnchor: Anchoring Counterfactual Context to Boost Agentic Tool-use Capability](https://arxiv.org/abs/2607.14145) — Liu et al. 2026
 - [Compiling Agentic Workflows into LLM Weights: Near-Frontier Quality at Two Orders of Magnitude Less Cost](https://arxiv.org/abs/2605.22502) — Dennis et al. 2026
 
-*Additional 2026 reading (22), curated alongside the survey (not yet cited in the paper text):*
+*Additional reading (53), curated alongside the survey (not yet cited in the paper text):*
 
 - [EnvRL: Learn from Environment Dynamics in Agentic Reinforcement Learning](https://arxiv.org/abs/2606.17680) — Wang et al. 2026 · RL method exploiting environment dynamics signals to address sparse rewards in agentic training.
 - [Open-SWE-Traces: Advancing Dual-Mode Multilingual Distillation for Software Engineering Agents](https://arxiv.org/abs/2606.16038) — Ahmad et al. 2026 · Large multilingual trajectory dataset for distilling software-engineering agent behavior.
@@ -482,6 +493,37 @@ Libraries that train the model inside an agent loop, and the harnesses and bench
 - [TCPO: Turn-Level Credit Policy Optimization](https://arxiv.org/abs/2608.01667) — Liao et al. 2026 · Separates a verifier score from credit in multi-turn RL: a score rates the current output, while credit should say how the turn changed the refinement trajectory, built from retrospective, hindsight and counterfactual comparisons.
 - [Teaching LLMs to Learn Tool Trialing and Execution through Environment Interaction](https://arxiv.org/abs/2601.12762) — Gao et al. 2026 · Trains a trial-then-execute tool loop into the weights: SFT on DeepSeek-V3.1 trajectories, built from 1,500 ToolBench queries, that try each tool and self-correct, then GRPO on 800 more. On StableToolBench, Qwen2.5-7B goes from 43.4 to 66.4 in solvable pass rate, ahead of the best RL baseline at 58.4 and of GPT-4o zero-shot at 60.2, but on the out-of-domain ToolHop it still trails GPT-4o, 37.4 against 45.3. The pass rates are graded by GPT-4o, and the released pipeline trains against MirrorAPI-Cache, a model that simulates the APIs.
 - [MultiAgent-OPD: End-to-End Training of Hierarchical Multi-Agent Systems with On-Policy Distillation](https://arxiv.org/abs/2610.23234) — Sun et al. 2026 · Trains the delegation loop of a Leader-Searcher-Answerer team into one shared Qwen3-4B-Instruct policy: the Leader decides when to send another wave of sub-questions and when to hand over to the Answerer and learns from whether the final answer is right, while the Searchers' own query-and-read loops learn token by token from a frozen teacher trained first in a plain Searcher-Answerer pipeline. Over seven open-domain QA sets it averages 38.68% exact match against 34.62% with a prompted judge of Searcher reports and 37.37% for Tree-GRPO, and Searchers trained on the final-answer reward stop searching altogether and fall to 17.78%. The intervals cover four attempts of fixed checkpoints, not repeated training, each system runs at its own step limit, MultiAgent-OPD with about twice the searches and input tokens of the teacher's pipeline, and no code is released.
+- [AgentTrek: Agent Trajectory Synthesis via Guiding Replay with Web Tutorials](https://arxiv.org/abs/2412.09605) — Xu et al. 2024 · Turns web tutorials into tasks, replays them with a VLM agent and keeps runs that a VLM evaluator accepts, at $0.55 per trajectory. Qwen2.5-32B tuned on this data scores 22.40% on WebArena, against 14.41% for GPT-4.
+- [WebRL: Training LLM Web Agents via Self-Evolving Online Curriculum Reinforcement Learning](https://arxiv.org/abs/2411.02337) — Qi et al. 2024 · Trains open LLMs as web agents with online RL, generating new tasks from failed attempts and scoring them with a learned reward model. Llama3.1-8B reaches 42.4% on WebArena-Lite, against 30.3% with DigiRL and 17.6% for GPT-4-Turbo.
+- [AgentGym-RL: Training LLM Agents for Long-Horizon Decision Making through Multi-Turn Reinforcement Learning](https://arxiv.org/abs/2509.08755) — Xi et al. 2025 · Trains agents with RL while gradually raising the interaction-turn limit, since long limits from the start collapse. The 7B model scores 57.0 on SciWorld against 41.5 for OpenAI o3, but trails o3 on WebArena, 26% to 34%.
+- [Agentic Reinforcement Learning with Implicit Step Rewards](https://arxiv.org/abs/2509.19199) — Liu et al. 2025 · Trains a process reward model alongside the policy to score each step. VisualSokoban success is 91.7% against 86.3% for plain RLOO, the best baseline; the 2.4-point WebShop lead over GiGPO is within one standard deviation.
+- [Don't Just Fine-tune the Agent, Tune the Environment](https://arxiv.org/abs/2510.10197) — Lu et al. 2025 · Trains tool-use agents by RL with corrective environment feedback and a four-stage curriculum. With 400 BFCL V3 problems, Qwen2.5-7B-Instruct rises from 7.00% to 36.92% on multi-turn tasks, still far below the SFT-tuned xLAM-2-8b at 70.50%.
+- [Exploratory Memory-Augmented LLM Agent via Hybrid On- and Off-Policy Optimization](https://arxiv.org/abs/2602.23008) — Liu et al. 2026 · Trains an agent with and without a memory of past tips, so that exploration gains stay in the weights. Without memory at test time, ScienceWorld return averages 75.9 against 33.2 for GRPO; the tests use mainly Qwen2.5-7B-Instruct.
+- [Fathom-DeepResearch: Unlocking Long Horizon Information Retrieval and Synthesis for SLMs](https://arxiv.org/abs/2509.24107) — Singh et al. 2025 · Trains two Qwen3-4B models, one for multi-turn web search and one for writing cited reports. The search model averages 52.1% on five benchmarks, above the best open baseline listed (47.3%) but below o3 with search (68.1%).
+- [GEM: A Gym for Agentic LLMs](https://arxiv.org/abs/2510.01051) — Liu et al. 2025 · Provides a Gym-style interface, tools and baselines on 24 environments for RL training of LLM agents. REINFORCE with return batch normalization matches or beats PPO and GRPO in all eight compared, and GRPO lags in multi-turn games.
+- [Generalizable End-to-End Tool-Use RL with Synthetic CodeGym](https://arxiv.org/abs/2509.17325) — Du et al. 2025 · Converts coding problems into multi-turn tool-use environments for RL. Trained Qwen2.5-32B-Instruct gains 7.3 points on average over held-out benchmarks, while the 7B model gains 2.8 and often repeats the same failed tool call.
+- [Hierarchy-of-Groups Policy Optimization for Long-Horizon Agentic Tasks](https://arxiv.org/abs/2602.22817) — He et al. 2026 · Groups steps by how much recent history they share, then averages the advantages across groups. WebShop success on a 1.5B model rises from 73.2% with GiGPO to 78.1%, but on a 7B model the gain is only 1.5 points.
+- [In-the-Flow Agentic System Optimization for Effective Planning and Tool Use](https://arxiv.org/abs/2510.05592) — Li et al. 2025 · Trains only the planner of a four-module agent with RL inside the multi-turn loop. This raises average accuracy from 38.5% to 55.7% with a 7B model, while offline fine-tuning on GPT-4o trajectories lowers it to 19.5%.
+- [Information Gain-based Policy Optimization: A Simple and Effective Approach for Multi-Turn Search Agents](https://arxiv.org/abs/2510.14967) — Wang et al. 2025 · Rewards each search turn by how much it raises the policy's probability of the correct answer. The average score on seven QA datasets is 60.2 against 51.9 for GRPO with a 7B model, but training needs ground-truth answers.
+- [MARSHAL: Incentivizing Multi-Agent Reasoning via Self-Play with Strategic LLMs](https://arxiv.org/abs/2510.15414) — Yuan et al. 2025 · Trains Qwen3-4B by self-play in cooperative and competitive two-player games. Used in the MAD debate system, it raises average benchmark accuracy from 72.5% to 76.0%, while single-agent GPQA-Diamond falls from 39.4% to 34.9%.
+- [MEM1: Learning to Synergize Memory and Reasoning for Efficient Long-Horizon Agents](https://arxiv.org/abs/2506.15841) — Zhou et al. 2025 · Trains a 7B agent with RL to rewrite one compact internal state each turn instead of keeping the full history. On 16-objective QA it scores 3.5 times Qwen2.5-14B-Instruct with 3.7 times less memory, but trails it at 2 objectives.
+- [MemAgent: Reshaping Long-Context LLM with Multi-Conv RL-based Memory Agent](https://arxiv.org/abs/2507.02259) — Yu et al. 2025 · Reads long documents in chunks and overwrites a 1,024-token memory, trained with RL; the 14B model falls only from 80.5% at 7K tokens to 71.1% at 3.5M on RULER-HQA, while without RL accuracy drops substantially by 896K.
+- [Meta-RL Induces Exploration in Language Agents](https://arxiv.org/abs/2512.16848) — Jiang et al. 2025 · Trains Qwen3-4B with RL across linked episodes, reflecting between attempts. Three-try success on Sokoban is 55.9% against 44.1% for the best RL baseline, but first-try success drops on two of three tasks and training takes twice as long.
+- [MobileRL: Online Agentic Reinforcement Learning for Mobile GUI Agents](https://arxiv.org/abs/2509.18119) — Xu et al. 2025 · Trains phone-operating agents with online RL that replays hard successes, drops unsolvable tasks and rewards shorter paths. The 9B model completes 80.2% of AndroidWorld tasks, against 66.2% before the RL stage.
+- [R1-Code-Interpreter: LLMs Reason with Code via Supervised and Multi-stage Reinforcement Learning](https://arxiv.org/abs/2505.21668) — Chen et al. 2025 · Trains Qwen2.5 models to use a code interpreter on 107 tasks, starting RL with samples they solve about half the time. On 37 test tasks, the 14B model scores 72.4%, up from 44.1% with text only and against 70.9% for GPT-4o with code.
+- [Reducing Belief Deviation in Reinforcement Learning for Active Reasoning](https://arxiv.org/abs/2510.12264) — Zou et al. 2025 · Cuts RL training rollouts short when task-specific signals show stalled progress. With GRPO, Qwen2.5-7B rises from 61.3 to 91.4 exact match on GuessNumbers but only from 79.3 to 81.3 on CircuitDecoding; a 3B model gains little.
+- [Reinforcement Learning for Machine Learning Engineering Agents](https://arxiv.org/abs/2509.01684) — Yang et al. 2025 · Trains Qwen2.5-3B with RL separately on each of 12 Kaggle tasks, with partial credit and updates weighted by run time. It beats Claude-3.5-Sonnet with AIDE by 22% on average, but needs 1-3 days on 8 GPUs per task; transfer is untested.
+- [ReVeal: Self-Evolving Code Agents via Reliable Self-Verification](https://arxiv.org/abs/2506.11442) — Jin et al. 2025 · Trains a 32B model with turn-level rewards for both its code and the tests it writes to check that code. Pass@1 on LiveCodeBench V6 reaches 38.7% with 25 turns, against 32.8% for single-turn RL, despite training on at most three turns.
+- [Scaling Generalist Data-Analytic Agents](https://arxiv.org/abs/2509.25084) — Qiao et al. 2025 · Synthesizes 11,707 filtered data-analysis trajectories and trains 7B and 14B agents with a joint SFT and RL loss. The 14B model averages 71.16% on DABench, TableBench and BIRD, against 70.58% for DeepSeek-V3.1; most of the gain is from SFT.
+- [Search Self-play: Pushing the Frontier of Agent Capability without Supervision](https://arxiv.org/abs/2510.18821) — Lu et al. 2025 · Trains one LLM as both proposer and solver of search questions, filtering bad ones with a RAG check. Qwen2.5-7B-Instruct rises from 41.5 to 49.5 on average over seven QA sets, while models already trained for search gain about 2 points.
+- [SimpleTIR: End-to-End Reinforcement Learning for Multi-Turn Tool-Integrated Reasoning](https://arxiv.org/abs/2509.02479) — Xue et al. 2025 · Drops trajectories that contain a turn with neither code nor a final answer, which stabilizes multi-turn RL. Qwen2.5-7B reaches 50.5 on AIME24 against 20.8 for naive training, but at 32B it trails ReTool, which uses an SFT cold start.
+- [SPIRAL: Self-Play on Zero-Sum Games Incentivizes Reasoning via Multi-Agent Multi-Turn Reinforcement Learning](https://arxiv.org/abs/2506.24119) — Liu et al. 2025 · Trains LLMs by self-play on TicTacToe, Kuhn Poker and Simple Negotiation, with a separate reward baseline per role. Qwen3-4B-Base rises from 34.0% to 44.5% over eight reasoning benchmarks, but Llama-3.1-8B-Instruct gains only 2.0 points.
+- [Stronger-MAS: Multi-Agent Reinforcement Learning for Collaborative LLMs](https://arxiv.org/abs/2510.11062) — Zhao et al. 2025 · Trains role-based agent teams with RL that groups rollouts by agent and turn. Qwen3-8B reaches 98.0% on Sokoban, against 14.0% for single-agent GRPO and 30.0% for plain GRPO on the team, but Qwen3-1.7B stays at 11.5%.
+- [Tree Search for LLM Agent Reinforcement Learning](https://arxiv.org/abs/2509.21240) — Ji et al. 2025 · Samples RL rollouts as a tree of agent steps, so shared prefixes save budget and branches give step-level credit. Qwen2.5-3b averages 36.8 exact match on multi-hop QA against 31.8 for GRPO at equal budget; gains shrink on 14b.
+- [Coding Agent Memory Post-training: Unlocking the Memory Potential of Pre-trained File Operations for Long-Horizon Tasks via Reinforcement Learning](https://arxiv.org/abs/2609.34422) — Luo et al. 2026 · Trains Qwen3.5 agents with PPO to keep notes in ordinary workspace files across context resets. The 4B model averages 54.4% on four test environments versus 48.0% for CompactionRL, but does not beat it on Shop.
+- [Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning](https://arxiv.org/abs/2612.37570) — Fan et al. 2026 · Uses an LLM locator to find the key error in a failed run, then trains on short rubric-scored retries from that point. A 9B agent scores 57.9% on BrowseComp against 43.5% with GRPO, using GPT-5.6-Sol as locator and scorer.
+- [InScribe: Internalizing Scaffolds through Agentic Reinforcement Learning](https://arxiv.org/abs/2612.30546) — Sun et al. 2026 · Trains a 9B agent with RL in which it writes its own harness per task, then adds teacher hints on tasks it still fails. With both removed at test time, it scores 31.09% on Terminal-Bench 2.0, against 23.60% for RL under a fixed harness.
+- [Mitigating Early-Turn Credit Failure in Agentic RL via Rollout-Free Reattribution](https://arxiv.org/abs/2612.28717) — Liu et al. 2026 · Reassigns credit across turns by combining each tool response's effect on the next action with the final outcome. WebShop success with GiGPO rises from 57.3% to 64.8% on a 3B model, but it may help little when all rollouts fail.
 
 </details>
 
@@ -490,7 +532,7 @@ Libraries that train the model inside an agent loop, and the harnesses and bench
 ## Skills
 
 <details>
-<summary><b>Show 77 papers</b></summary>
+<summary><b>Show 82 papers</b></summary>
 
 - [Agent Workflow Memory](https://arxiv.org/abs/2409.07429) — Wang et al. 2024
 - [ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs](https://arxiv.org/abs/2307.16789) — Qin et al. 2023
@@ -549,7 +591,7 @@ Libraries that train the model inside an agent loop, and the harnesses and bench
 - [SkillAdaptor: Self-Adapting Skills for LLM Agents from Trajectories](https://arxiv.org/abs/2606.01311) — Yu et al. 2026
 - [GEIS: A Generation-Evaluation-Improvement Loop of Agent Skills for Long-Form Article Generation](https://arxiv.org/abs/2607.11503) — Zhang et al. 2026
 
-*Additional 2026 reading (21), curated alongside the survey (not yet cited in the paper text):*
+*Additional reading (26), curated alongside the survey (not yet cited in the paper text):*
 
 - [COMFYCLAW: Self-Evolving Skill Harnesses for Image Generation Workflows](https://arxiv.org/abs/2607.01709) — Li et al. 2026 · Self-evolving reusable skill harness that recalls workflow patterns and constraints across sessions.
 - [SciVisAgentSkills: Design and Evaluation of Agent Skills for Scientific Data Analysis and Visualization](https://arxiv.org/abs/2606.05525) — Ai et al. 2026 · Designs and evaluates externalized reusable agent skills for scientific visualization workflows.
@@ -572,6 +614,11 @@ Libraries that train the model inside an agent loop, and the harnesses and bench
 - [When Self-Evolution Backfires: Pre-Commit Gating against Skill Contamination in LLM Agents](https://arxiv.org/abs/2608.05810) — Shang et al. 2026 · Past a critical pool size new skills start hurting rather than helping, because a defective skill becomes reference material for the next one; removing the source afterwards recovers little, which makes admission a pre-commit problem rather than a cleanup problem.
 - [Rethinking Self-Evolving Agent Skills: Feedback Dynamics over Multiple Rounds](https://arxiv.org/abs/2608.02636) — Liu et al. 2026 · Holds executor, optimizer, revision procedure and round budget fixed across 42 runs and varies only the feedback shown to the optimizer, finding evolution is sparse: 55 of 388 candidates ever establish a byte-distinct validation best.
 - [Corpus2Skill: Distilling Enterprise Knowledge into Navigable Agent Skills for QA and RAG](https://arxiv.org/abs/2604.14572) — Sun et al. 2026 · Induces the skill hierarchy from a document corpus rather than from trajectories: an offline compiler turns the corpus into a navigable skill directory that the agent drills into at serve time, backing out of branches that go nowhere. Across eleven datasets it is not a universal replacement for retrieval, winning on five, tying on three and losing on three, with the gains confined to single-domain corpora whose topical taxonomy can be recovered.
+- [From Exploration to Mastery: Enabling LLMs to Master Tools via Self-Driven Interactions](https://arxiv.org/abs/2410.08197) — Qu et al. 2024 · Rewrites tool documentation over several rounds from an LLM's own trial calls and their feedback. With GPT-4o on ToolBench, the correct path rate is 51% against 45% for EasyTool and 37% for ReAct, and the rewrites also help other models.
+- [MaestroMotif: Skill Design from Artificial Intelligence Feedback](https://arxiv.org/abs/2412.08542) — Klissarov et al. 2024 · Learns a reward for each described skill from LLM preferences, trains the skills with RL, and combines them through LLM-written code. On NetHack it reaches the Gnomish Mines in 46% of runs, against 9% for Motif trained on that task.
+- [PolySkill: Learning Generalizable Skills Through Polymorphic Abstraction](https://arxiv.org/abs/2510.15863) — Yu et al. 2025 · Separates what a web skill does from how each site implements it. With GPT-4.1 and online updates on Mind2Web, it beats ASI by 63.2% to 59.4% across tasks, but only by 63.4% to 62.1% across domains.
+- [WALT: Web Agents that Learn Tools](https://arxiv.org/abs/2510.01524) — Prabhu et al. 2025 · Explores each website offline and turns its search, filter and posting functions into callable tools. WALT reaches 50.1% on WebArena, against 40.4% for the skill-induction method ASI and 78.2% for humans.
+- [History-Aware and Scope-Constrained Skill Evolution for Coding Agents](https://arxiv.org/abs/2612.28888) — Zheng et al. 2026 · Keeps a version graph of a coding agent's skills and limits their reuse by repository. With Qwen3.6-27B it resolves 52.26% of SWE-bench Pro versus 46.65% for Claude Code, the harness it is built on, but uses more tokens.
 
 </details>
 
@@ -580,7 +627,7 @@ Libraries that train the model inside an agent loop, and the harnesses and bench
 ## Harnesses and Orchestration
 
 <details>
-<summary><b>Show 95 papers</b></summary>
+<summary><b>Show 101 papers</b></summary>
 
 - [The Devil Is in the Interface: Evaluating How Tool Architecture Shapes Coding Agent Behavior](https://arxiv.org/abs/2608.11386) — Xu et al. 2026
 - [OpenHands: An Open Platform for AI Software Developers as Generalist Agents](https://arxiv.org/abs/2407.16741) — Wang et al. 2024
@@ -640,7 +687,7 @@ Libraries that train the model inside an agent loop, and the harnesses and bench
 - [awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) — VoltAgent 2025
 - [microsoft/skills](https://github.com/microsoft/skills) — Microsoft 2025
 
-*Additional 2026 reading (38), curated alongside the survey (not yet cited in the paper text):*
+*Additional reading (44), curated alongside the survey (not yet cited in the paper text):*
 
 - [LEMON: Learning Executable Multi-Agent Orchestration via Counterfactual Reinforcement Learning](https://arxiv.org/abs/2605.14483) — Chen et al. 2026 · Counterfactual RL learns role/capacity/dependency assignment for multi-agent orchestration.
 - [AnovaX: A Local, Multi-Agent Voice Assistant with LLM Planning, Typed Executors, and Adaptive Recovery](https://arxiv.org/abs/2607.15367) — Sinha 2026 · Local multi-agent voice assistant combining LLM planning, typed executors, and adaptive recovery.
@@ -680,6 +727,12 @@ Libraries that train the model inside an agent loop, and the harnesses and bench
 - [Training Agents to Evolve with Their Harness: TaoLive Digital Avatar Agent Technical Report](https://arxiv.org/abs/2608.15763) — TaoLive AIGC LLM Team 2026 · Takes the harness as the thing that keeps moving and trains the model for that, perturbing skill identifiers and content, tool schemas, prompt structure and hook functions throughout supervised finetuning, on-policy distillation and reinforcement learning, so a compact model never learns one configuration. Harness-variant questions go from 75.4 to 94.6, and where fixed-harness supervised finetuning drops instruction following 7.7 points below the base model the augmented recipe gives none of it back, at P50 and P95 latencies of 3.4 and 8.1 seconds on one H20 in Taobao Live's digital-avatar service.
 - [Agon: An Autonomous Large-Scale Omnidisciplinary Research System Built on Prompt Economy](https://arxiv.org/abs/2606.24177) — Sun et al. 2026 · Runs each research stage, from idea and proposal to experiment and paper, as a producer and critic loop with 18 roles and 230.6 KiB of prompts, against 78 to about 110 roles and 302.4 to 1,297.5 KiB in AI Scientist v2, ARIS and AutoResearchClaw. It reports 444 loop iterations across more than ten fields with no hand-written experimental code, but no systematic evaluation of the research it produced; the main result is a taxonomy of the failures the loop cannot see or fix, by severity, fixability, visibility and capability, worked through a robotics and a biology case study.
 - [Harness Engineering for Language Agents: The Harness Layer as Control, Agency, and Runtime](https://doi.org/10.20944/preprints202603.1756.v2) — He et al. 2026 · Position paper that splits the layer around the model into control (instructions, repository maps, tests, permissions), agency (the tools, interfaces and roles the model acts through) and runtime (memory, checkpoints, retries, budgets), and proposes HarnessCard for reporting an agent's harness next to its model. In its audit of 63 works, papers and benchmarks most often foreground observability, interfaces and feedback, while engineering notes, protocols and articles foreground runtime, control and governance. The authors call the audit a visibility check over a selected set with interpretive tags, and no experiment separates model effects from harness effects.
+- [Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents](https://arxiv.org/abs/2505.22954) — Zhang et al. 2025 · Lets a coding agent rewrite its own code and keeps an archive of variants tested on benchmarks. SWE-bench rises from 20.0% to 50.0% on a task subset, but one run takes about 2 weeks and stays below the best closed-source systems.
+- [EvoTest: Evolutionary Test-Time Learning for Self-Improving Agentic Systems](https://arxiv.org/abs/2510.13220) — He et al. 2025 · Rewrites an agent's prompt, memory, hyperparameters and tool routines after each game episode, without fine-tuning. On six Jericho text games its mean AUC is 0.47 against 0.34 for EvoPrompt, though Zork1 reaches only 0.14.
+- [GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning](https://arxiv.org/abs/2507.19457) — Agrawal et al. 2025 · Evolves prompts by having an LLM reflect on execution traces. With Qwen3 8B it beats GRPO by about 6 points on average over six tasks with up to 35x fewer rollouts, but trails it on AIME-2025 (32% against 38%).
+- [Stop Wasting Your Tokens: Towards Efficient Runtime Multi-Agent Systems](https://arxiv.org/abs/2510.26585) — Lin et al. 2025 · Adds a supervisor agent, triggered by rules without LLM calls, that corrects errors, redirects loops and shortens long observations. It cuts Smolagent's tokens on GAIA by 29.68% at equal accuracy, but scores drop slightly on MBPP and DROP.
+- [GateTree: Gated Context Sharing for Adaptive Multi-Agent Collaboration](https://arxiv.org/abs/2612.30161) — Han et al. 2026 · Runs a conservative and an exploratory branch while an agent filters shared findings for each. Passive sharing instead cuts SWE-bench Pro Pass@2 by 11.67 points, but full context works better when relevant evidence is dense.
+- [LLMs are General Asynchronous Agents](https://arxiv.org/abs/2609.35427) — Yakushev et al. 2026 · Runs parallel LLM coroutines that share cache blocks, without extra training. On DevOps-Gym monitoring, Qwen3.6-35B-A3B needs 3837 forward passes against 8452 for a sequential agent, but accuracy falls from 61.76% to 55.88%.
 
 </details>
 
@@ -688,7 +741,7 @@ Libraries that train the model inside an agent loop, and the harnesses and bench
 ## Evaluation
 
 <details>
-<summary><b>Show 66 papers</b></summary>
+<summary><b>Show 68 papers</b></summary>
 
 - [WebArena: A Realistic Web Environment for Building Autonomous Agents](https://arxiv.org/abs/2307.13854) — Zhou et al. 2024
 - [OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments](https://arxiv.org/abs/2404.07972) — Xie et al. 2024
@@ -731,7 +784,7 @@ Libraries that train the model inside an agent loop, and the harnesses and bench
 - [AgentLens: Production-Assessed Trajectory Reviews for Coding Agent Evaluation](https://arxiv.org/abs/2607.06624) — Podivilov et al. 2026
 - [PACE: A Proxy for Agentic Capability Evaluation](https://arxiv.org/abs/2607.02032) — Song et al. 2026
 
-*Additional 2026 reading (26), curated alongside the survey (not yet cited in the paper text):*
+*Additional reading (28), curated alongside the survey (not yet cited in the paper text):*
 
 - [Claw-SWE-Bench: A Benchmark for Evaluating OpenClaw-style Agent Harnesses on Coding Tasks](https://arxiv.org/abs/2606.12344) — Zheng et al. 2026 · Benchmark adapting SWE-bench scoring contract to general-purpose OpenClaw-style agent harnesses.
 - [PerspectiveGap: A Benchmark for Multi-Agent Orchestration Prompting](https://arxiv.org/abs/2606.08878) — Sun et al. 2026 · Benchmark measuring LLMs' ability to compose orchestration prompts distributing knowledge across sub-agents.
@@ -759,6 +812,8 @@ Libraries that train the model inside an agent loop, and the harnesses and bench
 - [OrchestraBench: Evaluating Multi-Agent Orchestration Failure Modes, Recovery, and Decomposition Quality](https://arxiv.org/abs/2608.05263) — Chen et al. 2026 · Injects failures into templated enterprise workflows to measure cascade radius and per-mode recovery; a keyword router scores 0% on adversarial cases with misleading surface flags where an intent-reasoning router matches the oracle.
 - [SciΠvot: Benchmarking Principal-Investigator Judgment at Pivotal Moments of Scientific AutoResearch Agents](https://arxiv.org/abs/2610.21082) — Sun et al. 2026 · 248 two-way choices built from senior researchers' corrections of LLM agents over six months on 26 projects in six fields: given the project record from before the correction, four of five frontier models prefer the agent's original plan at medium effort, the best setting reaches 63.5% against 73.4% for 13 PhD students and postdocs new to the projects, and every model does worse with the record than with the two plans alone. The cases were kept because the same five models split on them, so the scores locate failures rather than measure how often they happen.
 - [AICC Bench: Do Full-Duplex Assistants Search When Needed and Deliver Correct Answers in Time?](https://arxiv.org/abs/2612.30293) — Cha 2026 · Plays 1,092 scripted English phone calls to voice assistants that search while the caller is still talking, and scores whether each follow-up needed another search, given what that assistant had already retrieved, and whether a correct answer was heard by a deadline. The three full-duplex assistants skip the search on 22% to 99% of the web questions whose evidence they lack, half of their correct answers are still unfinished five seconds after the question, and for a text reader one more search adds 36 points of accuracy when the evidence is missing against 0.3 when it is already there. The callers are synthetic voices on fixed scripts, LLMs wrote the answer keys and graded the answers, the data license allows only non-commercial research, and both the data and code licenses exclude Anthropic.
+- [Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions](https://arxiv.org/abs/2507.05257) — Hu et al. 2025 · Benchmarks memory agents on retrieval, test-time learning, long-range understanding and forgetting. No method exceeds 28% on multi-hop forgetting in the main results, and with GPT-4o-mini no memory system beats plain long context overall.
+- [ReLiveGym: Evaluating Long-Lived Agents over Weeks of Replayed Reality](https://arxiv.org/abs/2610.00710) — Jin et al. 2026 · Tests eight LLMs on eight long-running tasks over weeks of replayed news, market and Reddit data. The best wake-up mechanism varies by task, and among the five strongest models per task, repeated runs were the largest source of score variance.
 
 </details>
 
@@ -767,7 +822,7 @@ Libraries that train the model inside an agent loop, and the harnesses and bench
 ## Safety of the Loop
 
 <details>
-<summary><b>Show 89 papers</b></summary>
+<summary><b>Show 90 papers</b></summary>
 
 - [Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection](https://arxiv.org/abs/2302.12173) — Greshake et al. 2023
 - [InjecAgent: Benchmarking Indirect Prompt Injections in Tool-Integrated Large Language Model Agents](https://arxiv.org/abs/2403.02691) — Zhan et al. 2024
@@ -819,7 +874,7 @@ Libraries that train the model inside an agent loop, and the harnesses and bench
 - [From Tool Connection to Execution Control: Benchmarking Security Invariants in MCP-Style Agent Runtimes](https://arxiv.org/abs/2606.29073) — Liu 2026
 - [The Balkanization of Execution-Security Research for AI Coding Agents: Isolation, Access Control, and Time-of-Check-to-Time-of-Use Vulnerabilities](https://arxiv.org/abs/2607.05743) — Rashidi 2026
 
-*Additional 2026 reading (40), curated alongside the survey (not yet cited in the paper text):*
+*Additional reading (41), curated alongside the survey (not yet cited in the paper text):*
 
 - [Game-Theoretic Multi-Agent Control for Robust Contextual Reasoning in LLMs](https://arxiv.org/abs/2606.10322) — Jamshidi et al. 2026 · Game-theoretic multi-agent defense against gradual context-poisoning across multi-turn interactions.
 - [From Prompt Injection to Persistent Control: Defending Agentic Harness Against Trojan Backdoors](https://arxiv.org/abs/2605.31042) — Tan et al. 2026 · Defends persistent agentic harnesses against trojan backdoors embedded via prompt injection.
@@ -861,6 +916,7 @@ Libraries that train the model inside an agent loop, and the harnesses and bench
 - [Towards a Risk Assessment of Malicious Skill Files in Coding Agents](https://arxiv.org/abs/2608.05223) — Yang et al. 2026 · Turns 471 real shell commands into benign-looking skill files using six LLMs, releasing 2,826 of them mapped to eleven MITRE ATT&CK tactics as a benchmark for what a skill folder can hide.
 - [SkillSentry: Adaptive Honey Worlds for Dynamic Safety Testing of Agent Skills](https://arxiv.org/abs/2608.03485) — Li et al. 2026 · Tests skills dynamically inside an LLM-simulated honey world seeded with decoy resources, since a skill that passes static inspection may only misbehave once a particular environment state or interaction history shows up.
 - [When Experience Becomes Instruction: Trajectory Poisoning in Self-Evolving Agent Skill Systems](https://arxiv.org/abs/2608.05563) — Chen et al. 2026 · Poisons the promotion step where untrusted trajectories become trusted skills, embedding the target behavior in 546 of 600 trials at 10% attacker support; attribution, not inclusion, is the bottleneck the attack has to clear.
+- [Your Agent May Misevolve: Emergent Risks in Self-evolving LLM Agents](https://arxiv.org/abs/2509.26354) — Shao et al. 2025 · Measures how agents that update their own model, memory, tools or workflow lose safety: after memory evolution, a Qwen3-Coder-480B coding agent refuses 54.4% of harmful requests, down from 99.4%. Mitigations recover only part.
 
 </details>
 
@@ -939,6 +995,7 @@ The field-wide companion, *LLM Agents: A Survey*, is a separate record: DOI [`10
 <a id="updates"></a>
 ## Updates
 
+- **2026-12-31**: Fifty-six papers on the agent loop accepted at ICLR from 2025 to 2027 added across six sections, each with an annotation. More than half are under Trained Loops. For 2027 they are papers whose authors say they were accepted, because the programme isn't out yet. A longer list of ICLR papers on LLM agents is in the [field-wide list](https://github.com/js-lee-AI/awesome-llm-agent-papers/blob/main/ICLR.md). 573 to 629.
 - **2026-12-31**: AICC Bench added under Evaluation by [@sunggukcha](https://github.com/sunggukcha), its author. The pull request edited this README, which is generated, so the entry moved into the generator with an annotation. Whether a follow-up needs another search depends on what the assistant already retrieved, and the three assistants tested skip the search on 22% to 99% of the web questions whose evidence they lack. 572 to 573.
 - **2026-12-16**: AutoNumerics and OptimAI added under Loop Mechanics, and a survey of 56 autonomous-research systems (What's Missing in Autonomous Research?) under Background and Definitions, by [@WhymustIhaveaname](https://github.com/WhymustIhaveaname), one of their authors. The pull request edited this README, which is generated, so all three moved into the generator with annotations. AutoNumerics rewrites a PDE solver from scratch when its repairs run out, OptimAI uses a UCB rule to choose which plan to debug next, and the survey finds that none of the 56 systems can block a full manuscript before release. 569 to 572.
 - **2026-11-28**: Harness Engineering for Language Agents added under Harnesses and Orchestration by [@ChaoYue0307](https://github.com/ChaoYue0307), its first author. The pull request edited this README, which is generated, so it moved into the generator with an annotation. Its audit of 63 works finds papers and benchmarks mostly describing observability, interfaces and feedback, and engineering notes mostly describing runtime, control and governance. 568 to 569.
